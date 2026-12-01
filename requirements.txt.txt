@@ -1,8 +1,0 @@
-requirements.txt
-
-
-streamlit
-scikit-learn
-pandas
-numpy
-joblib
